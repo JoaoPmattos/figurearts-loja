@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FigureArts — estátuas e action figures originais das maiores franquias. Parcele em até 10x, frete seguro e atendimento especializado.">
+    <meta name="theme-color" content="#0b0b0d">
+    <title>FigureArts | Colecionáveis Exclusivos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE AVISOS -->
+    <div class="topbar">
+        <div class="topbar-track">
+            <span><i class="fa-solid fa-truck-fast"></i> Frete grátis acima de R$ 2.000</span>
+            <span><i class="fa-solid fa-credit-card"></i> Até 10x sem juros</span>
+            <span><i class="fa-brands fa-pix"></i> 5% off no Pix</span>
+            <span><i class="fa-solid fa-certificate"></i> 100% originais com certificado</span>
+            <span aria-hidden="true"><i class="fa-solid fa-truck-fast"></i> Frete grátis acima de R$ 2.000</span>
+            <span aria-hidden="true"><i class="fa-solid fa-credit-card"></i> Até 10x sem juros</span>
+            <span aria-hidden="true"><i class="fa-brands fa-pix"></i> 5% off no Pix</span>
+            <span aria-hidden="true"><i class="fa-solid fa-certificate"></i> 100% originais com certificado</span>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">FIGURE<span>ARTS</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="colecao.html">Coleção</a></li>
+                <li><a href="#prevenda">Pré-venda</a></li>
+                <li><a href="#atendimento">Atendimento</a></li>
+                <li><a href="#faq">Dúvidas</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="searchToggle" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn hide-sm" id="favBtn" aria-label="Favoritos">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="counter" id="favCount">0</span>
+                </button>
+                <button class="icon-btn" id="cartBtn" aria-label="Abrir carrinho">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="counter" id="cartCount">0</span>
+                </button>
+                <button class="icon-btn burger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+
+        <form class="search-bar" id="searchBar" action="colecao.html" role="search">
+            <div class="container search-inner">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" name="q" placeholder="Buscar personagem, franquia ou escala..." aria-label="Buscar produtos">
+                <button type="submit" class="btn btn--primary btn--sm">Buscar</button>
+            </div>
+        </form>
+    </header>
+
+    <!-- MENU MOBILE -->
+    <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-head">
+            <a href="index.html" class="logo">FIGURE<span>ARTS</span></a>
+            <button class="icon-btn" data-close-menu aria-label="Fechar menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul>
+            <li><a href="index.html" data-close-menu>Início <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="colecao.html" data-close-menu>Coleção <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#prevenda" data-close-menu>Pré-venda <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#atendimento" data-close-menu>Atendimento <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="#faq" data-close-menu>Dúvidas <i class="fa-solid fa-chevron-right"></i></a></li>
+        </ul>
+        <a class="btn btn--whatsapp btn--block" data-whatsapp="Olá! Vim pelo site e gostaria de ajuda." target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-slides" id="heroSlides"></div>
+        <div class="hero-glow"></div>
+
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="eyebrow" id="heroTag">Pré-venda aberta</span>
+                <h1 id="heroTitle">A arte <span>em escala</span></h1>
+                <p id="heroText">Modelos exclusivos feitos à mão para colecionadores exigentes.</p>
+
+                <div class="hero-ctas">
+                    <a href="colecao.html" class="btn btn--primary btn--lg">
+                        Ver coleção <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a class="btn btn--ghost btn--lg" data-whatsapp="Olá! Quero ajuda de um especialista para escolher uma estátua." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i> Falar com especialista
+                    </a>
+                </div>
+
+                <ul class="hero-stats">
+                    <li><strong data-count="5000" data-prefix="+">0</strong><span>colecionadores</span></li>
+                    <li><strong data-count="100" data-suffix="%">0</strong><span>originais</span></li>
+                    <li><strong data-count="4.9" data-decimals="1">0</strong><span><i class="fa-solid fa-star"></i> avaliação</span></li>
+                </ul>
+            </div>
+
+            <div class="hero-spotlight" data-quick-view="3">
+                <span class="badge badge--last">Últimas unidades</span>
+                <img src="https://cdn.shopify.com/s/files/1/0911/3056/0819/files/7130123_1024x1024.jpg?v=1779118691" alt="Estátua Batman Trinity">
+                <div class="spotlight-info">
+                    <small>Destaque do mês</small>
+                    <strong>Batman Trinity Legacy 1/4</strong>
+                    <span class="price">R$ 7.499,99</span>
+                </div>
+                <span class="spotlight-cta"><i class="fa-solid fa-eye"></i></span>
+            </div>
+        </div>
+
+        <div class="container hero-controls">
+            <div class="hero-dots" id="heroDots"></div>
+            <a href="#destaques" class="scroll-hint" aria-label="Rolar para os destaques"><span></span></a>
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="benefits">
+        <div class="container benefits-grid">
+            <div class="benefit reveal">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div><strong>Originais e certificados</strong><span>Licenciados oficiais</span></div>
+            </div>
+            <div class="benefit reveal" style="--d: .1s">
+                <i class="fa-solid fa-box-open"></i>
+                <div><strong>Embalagem blindada</strong><span>Seguro total no envio</span></div>
+            </div>
+            <div class="benefit reveal" style="--d: .2s">
+                <i class="fa-solid fa-credit-card"></i>
+                <div><strong>10x sem juros</strong><span>Ou 5% off no Pix</span></div>
+            </div>
+            <div class="benefit reveal" style="--d: .3s">
+                <i class="fa-solid fa-headset"></i>
+                <div><strong>Atendimento humano</strong><span>Seg a Sáb, 9h às 20h</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section class="section" id="destaques">
+        <div class="container">
+            <div class="section-head reveal">
+                <div>
+                    <span class="eyebrow">Curadoria FigureArts</span>
+                    <h2>Destaques da <span>semana</span></h2>
+                </div>
+                <div class="carousel-nav">
+                    <button class="round-btn" id="prevBtn" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="round-btn" id="nextBtn" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <div class="carousel-track" id="productsTrack"></div>
+            <div class="carousel-progress"><span id="carouselProgress"></span></div>
+
+            <div class="center reveal">
+                <a href="colecao.html" class="btn btn--outline">Ver toda a coleção <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARCAS -->
+    <section class="brands" aria-label="Marcas parceiras">
+        <div class="brands-track">
+            <span>Iron Studios</span><i class="fa-solid fa-star"></i>
+            <span>Sideshow</span><i class="fa-solid fa-star"></i>
+            <span>Hot Toys</span><i class="fa-solid fa-star"></i>
+            <span>Prime 1 Studio</span><i class="fa-solid fa-star"></i>
+            <span>McFarlane</span><i class="fa-solid fa-star"></i>
+            <span>Gamerverse</span><i class="fa-solid fa-star"></i>
+            <span aria-hidden="true">Iron Studios</span><i class="fa-solid fa-star"></i>
+            <span aria-hidden="true">Sideshow</span><i class="fa-solid fa-star"></i>
+            <span aria-hidden="true">Hot Toys</span><i class="fa-solid fa-star"></i>
+            <span aria-hidden="true">Prime 1 Studio</span><i class="fa-solid fa-star"></i>
+            <span aria-hidden="true">McFarlane</span><i class="fa-solid fa-star"></i>
+            <span aria-hidden="true">Gamerverse</span><i class="fa-solid fa-star"></i>
+        </div>
+    </section>
+
+    <!-- FRANQUIAS -->
+    <section class="section" id="franquias">
+        <div class="container">
+            <div class="section-head reveal">
+                <div>
+                    <span class="eyebrow">Navegue por universo</span>
+                    <h2>Escolha sua <span>franquia</span></h2>
+                </div>
+            </div>
+
+            <div class="franchise-grid">
+                <a href="colecao.html?franquia=marvel" class="franchise-card franchise-card--big reveal">
+                    <img src="https://cdn.shopify.com/s/files/1/0911/3056/0819/files/11930217_327ad655-1669-44ab-8911-cdcc7300de64_1024x1024.jpg?v=1790951140" alt="Marvel" loading="lazy">
+                    <div class="franchise-info">
+                        <h3>Marvel</h3>
+                        <span>53 peças <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="colecao.html?franquia=dc" class="franchise-card reveal" style="--d: .1s">
+                    <img src="https://cdn.shopify.com/s/files/1/0911/3056/0819/files/7130135_1024x1024.jpg?v=1779118692" alt="DC Comics" loading="lazy">
+                    <div class="franchise-info">
+                        <h3>DC Comics</h3>
+                        <span>22 peças <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="colecao.html?franquia=starwars" class="franchise-card reveal" style="--d: .2s">
+                    <img src="https://ironstudios.com.br/cdn/shop/files/7369142_1024x1024.jpg?v=1765823263" alt="Star Wars" loading="lazy">
+                    <div class="franchise-info">
+                        <h3>Star Wars</h3>
+                        <span>15 peças <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="colecao.html?franquia=marvel" class="franchise-card franchise-card--wide reveal" style="--d: .3s">
+                    <img src="https://ironstudios.com.br/cdn/shop/files/090710_2_832142df-5934-4764-a235-d844393e1a17_1024x1024.jpg?v=1753848739" alt="Vilões" loading="lazy">
+                    <div class="franchise-info">
+                        <h3>Spider-Man vs Villains</h3>
+                        <span>Coleção completa <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÉ-VENDA / CONTAGEM -->
+    <section class="section" id="prevenda">
+        <div class="container">
+            <div class="promo reveal">
+                <div class="promo-media">
+                    <img src="https://cdn.shopify.com/s/files/1/0911/3056/0819/files/11638610_1024x1024.jpg?v=1789671581" alt="Wolverine - Infinity Gauntlet Diorama" loading="lazy">
+                </div>
+                <div class="promo-content">
+                    <span class="eyebrow">Pré-venda exclusiva</span>
+                    <h2>Wolverine <span>Infinity Gauntlet</span></h2>
+                    <p>Garanta a sua com apenas <strong>20% de entrada</strong> e pague o restante na chegada. Lote limitado a 150 unidades numeradas.</p>
+
+                    <div class="countdown" id="countdown">
+                        <div><strong data-unit="days">00</strong><span>dias</span></div>
+                        <div><strong data-unit="hours">00</strong><span>horas</span></div>
+                        <div><strong data-unit="minutes">00</strong><span>min</span></div>
+                        <div><strong data-unit="seconds">00</strong><span>seg</span></div>
+                    </div>
+
+                    <div class="stock">
+                        <div class="stock-info"><span>Reservadas</span><strong>112 / 150</strong></div>
+                        <div class="stock-bar"><span style="--w: 75%"></span></div>
+                    </div>
+
+                    <div class="promo-ctas">
+                        <button class="btn btn--primary btn--lg" data-add="5"><i class="fa-solid fa-lock"></i> Reservar agora</button>
+                        <button class="btn btn--ghost btn--lg" data-quick-view="5">Ver detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="section section--alt" id="depoimentos">
+        <div class="container">
+            <div class="section-head section-head--center reveal">
+                <div>
+                    <span class="eyebrow">Quem coleciona, recomenda</span>
+                    <h2>O que dizem nossos <span>clientes</span></h2>
+                    <p class="rating-summary"><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> 4,9 de 5 · +1.200 avaliações</p>
+                </div>
+            </div>
+
+            <div class="testimonials">
+                <article class="testimonial reveal">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>“O Darth Vader chegou impecável, embalagem absurda de bem feita. Atendimento no WhatsApp me ajudou a escolher a escala certa.”</p>
+                    <div class="author">
+                        <span class="avatar">RM</span>
+                        <div><strong>Rafael M.</strong><small>São Paulo · Compra verificada</small></div>
+                    </div>
+                </article>
+                <article class="testimonial reveal" style="--d: .1s">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>“Já é minha terceira estátua aqui. Parcelamento sem juros e entrega antes do prazo. Loja de confiança para colecionador.”</p>
+                    <div class="author">
+                        <span class="avatar">CA</span>
+                        <div><strong>Camila A.</strong><small>Belo Horizonte · Compra verificada</small></div>
+                    </div>
+                </article>
+                <article class="testimonial reveal" style="--d: .2s">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p>“Reservei o Magneto na pré-venda com 20% de entrada. Recebi atualizações de status do pedido o tempo todo. Recomendo!”</p>
+                    <div class="author">
+                        <span class="avatar">LF</span>
+                        <div><strong>Lucas F.</strong><small>Curitiba · Compra verificada</small></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ATENDIMENTO -->
+    <section class="section" id="atendimento">
+        <div class="container contact-grid">
+            <div class="contact-intro reveal">
+                <span class="eyebrow">Canais de atendimento</span>
+                <h2>Fale com um <span>especialista</span></h2>
+                <p>Dúvidas sobre escala, pré-venda, frete ou parcelamento? Nossa equipe é formada por colecionadores e responde rápido.</p>
+
+                <div class="channels">
+                    <a class="channel channel--whatsapp" data-whatsapp="Olá! Vim pelo site e gostaria de atendimento." target="_blank" rel="noopener">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div><strong>WhatsApp</strong><span>Resposta em até 5 min</span></div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+                    <a class="channel" href="mailto:contato@figurearts.com.br">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div><strong>E-mail</strong><span>contato@figurearts.com.br</span></div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+                    <a class="channel" href="https://instagram.com/" target="_blank" rel="noopener">
+                        <i class="fa-brands fa-instagram"></i>
+                        <div><strong>Instagram</strong><span>@figurearts</span></div>
+                        <i class="fa-solid fa-arrow-right arrow"></i>
+                    </a>
+                </div>
+
+                <p class="hours"><span class="dot-online"></span> Online agora · Seg a Sáb, 9h às 20h</p>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm" style="--d: .15s">
+                <h3>Envie sua mensagem</h3>
+                <p>Respondemos pelo WhatsApp em poucos minutos.</p>
+
+                <div class="field">
+                    <input type="text" id="cName" name="name" placeholder=" " required>
+                    <label for="cName">Seu nome</label>
+                </div>
+                <div class="field">
+                    <select id="cSubject" name="subject" required>
+                        <option value="Dúvida sobre produto">Dúvida sobre produto</option>
+                        <option value="Pré-venda">Pré-venda</option>
+                        <option value="Status do pedido">Status do pedido</option>
+                        <option value="Troca ou devolução">Troca ou devolução</option>
+                    </select>
+                    <label for="cSubject" class="label-fixed">Assunto</label>
+                </div>
+                <div class="field">
+                    <textarea id="cMsg" name="message" rows="4" placeholder=" " required></textarea>
+                    <label for="cMsg">Como podemos ajudar?</label>
+                </div>
+                <button type="submit" class="btn btn--whatsapp btn--block btn--lg"><i class="fa-brands fa-whatsapp"></i> Enviar pelo WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+        <div class="container faq-wrap">
+            <div class="section-head section-head--center reveal">
+                <div>
+                    <span class="eyebrow">Tire suas dúvidas</span>
+                    <h2>Perguntas <span>frequentes</span></h2>
+                </div>
+            </div>
+
+            <div class="faq">
+                <details class="reveal">
+                    <summary>Os produtos são originais? <i class="fa-solid fa-plus"></i></summary>
+                    <p>Sim. Trabalhamos apenas com distribuidores oficiais e todas as peças acompanham certificado de autenticidade do fabricante.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Como funciona a pré-venda? <i class="fa-solid fa-plus"></i></summary>
+                    <p>Você reserva a peça com 20% de entrada e paga o restante quando ela chega ao nosso estoque. Avisamos cada etapa por e-mail e WhatsApp.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Qual o prazo e como é feita a entrega? <i class="fa-solid fa-plus"></i></summary>
+                    <p>Enviamos em até 2 dias úteis com embalagem reforçada e seguro total. O prazo varia de 3 a 10 dias úteis conforme a região.</p>
+                </details>
+                <details class="reveal">
+                    <summary>Quais formas de pagamento vocês aceitam? <i class="fa-solid fa-plus"></i></summary>
+                    <p>Cartão de crédito em até 10x sem juros, Pix com 5% de desconto e boleto bancário.</p>
+                </details>
+                <details class="reveal">
+                    <summary>E se a peça chegar com defeito? <i class="fa-solid fa-plus"></i></summary>
+                    <p>Você tem 7 dias para solicitar troca ou devolução. Basta chamar nosso atendimento com fotos do produto e da embalagem.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container newsletter-inner reveal">
+            <div>
+                <h2>Seja o primeiro a saber dos <span>lançamentos</span></h2>
+                <p>Receba pré-vendas exclusivas e cupons antes de todo mundo.</p>
+            </div>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Seu melhor e-mail" aria-label="E-mail" required>
+                <button type="submit" class="btn btn--primary">Quero receber</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">FIGURE<span>ARTS</span></a>
+                <p>Estátuas e colecionáveis originais das maiores franquias, com curadoria de quem é fã.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/JoaoPmattos" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/jo%C3%A3opereiraa/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Loja</h4>
+                <ul>
+                    <li><a href="colecao.html">Coleção completa</a></li>
+                    <li><a href="#prevenda">Pré-venda</a></li>
+                    <li><a href="colecao.html?franquia=marvel">Marvel</a></li>
+                    <li><a href="colecao.html?franquia=dc">DC Comics</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Ajuda</h4>
+                <ul>
+                    <li><a href="#faq">Perguntas frequentes</a></li>
+                    <li><a href="#faq">Trocas e devoluções</a></li>
+                    <li><a href="#faq">Prazos de entrega</a></li>
+                    <li><a href="#atendimento">Fale conosco</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Pagamento</h4>
+                <div class="payments">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-amex"></i>
+                    <i class="fa-brands fa-pix"></i>
+                    <i class="fa-solid fa-barcode"></i>
+                </div>
+                <p class="secure"><i class="fa-solid fa-lock"></i> Compra 100% segura</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span data-year>2026</span> FigureArts. Desenvolvido por João Pedro.</p>
+            <a href="#inicio" class="back-top-link">Voltar ao topo <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- COMPONENTES GLOBAIS -->
+    <a class="whatsapp-float" data-whatsapp="Olá! Vim pelo site e gostaria de atendimento." target="_blank" rel="noopener" aria-label="Atendimento pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tip">Precisa de ajuda? <strong>Fale conosco</strong></span>
+    </a>
+    <button class="back-top" id="backTop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrinho">
+        <div class="drawer-head">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Seu carrinho</h3>
+            <button class="icon-btn" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="free-shipping" id="freeShipping"></div>
+        <ul class="cart-items" id="cartItems"></ul>
+        <div class="drawer-foot" id="cartFoot"></div>
+    </aside>
+
+    <div class="modal" id="quickView" aria-hidden="true" role="dialog" aria-modal="true"></div>
+    <div class="toast-stack" id="toastStack"></div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/home.js"></script>
+</body>
+
+</html>

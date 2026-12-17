@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coleção completa FigureArts — filtre por franquia, escala e preço.">
+    <meta name="theme-color" content="#0b0b0d">
+    <title>Coleção Completa | FigureArts</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="page-collection">
+
+    <!-- NAVBAR -->
+    <header class="header is-solid" id="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">FIGURE<span>ARTS</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="colecao.html" class="active">Coleção</a></li>
+                <li><a href="index.html#prevenda">Pré-venda</a></li>
+                <li><a href="index.html#atendimento">Atendimento</a></li>
+                <li><a href="index.html#faq">Dúvidas</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn hide-sm" id="favBtn" aria-label="Favoritos">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="counter" id="favCount">0</span>
+                </button>
+                <button class="icon-btn" id="cartBtn" aria-label="Abrir carrinho">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="counter" id="cartCount">0</span>
+                </button>
+                <button class="icon-btn burger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MENU MOBILE -->
+    <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-head">
+            <a href="index.html" class="logo">FIGURE<span>ARTS</span></a>
+            <button class="icon-btn" data-close-menu aria-label="Fechar menu"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul>
+            <li><a href="index.html">Início <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="colecao.html" data-close-menu>Coleção <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="index.html#prevenda">Pré-venda <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="index.html#atendimento">Atendimento <i class="fa-solid fa-chevron-right"></i></a></li>
+            <li><a href="index.html#faq">Dúvidas <i class="fa-solid fa-chevron-right"></i></a></li>
+        </ul>
+        <a class="btn btn--whatsapp btn--block" data-whatsapp="Olá! Vim pelo site e gostaria de ajuda." target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- CABEÇALHO DA COLEÇÃO -->
+    <section class="collection-hero">
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Você está em">
+                <a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i>
+                <span>Colecionáveis</span> <i class="fa-solid fa-chevron-right"></i>
+                <strong id="crumbCurrent">Todos</strong>
+            </nav>
+            <h1>Coleção <span>completa</span></h1>
+            <p>Estátuas originais, numeradas e com certificado. Parcele em até 10x sem juros.</p>
+        </div>
+    </section>
+
+    <!-- TOOLBAR -->
+    <div class="toolbar-wrap">
+        <div class="container toolbar">
+            <button class="btn btn--outline btn--sm filter-toggle" id="filterToggle">
+                <i class="fa-solid fa-sliders"></i> Filtros <span class="pill" id="activeFilters" hidden>0</span>
+            </button>
+
+            <div class="search-field">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" id="searchInput" placeholder="Buscar na coleção..." aria-label="Buscar na coleção">
+            </div>
+
+            <div class="chips" id="franchiseChips">
+                <button class="chip is-active" data-franchise="all">Todos</button>
+                <button class="chip" data-franchise="marvel">Marvel</button>
+                <button class="chip" data-franchise="dc">DC Comics</button>
+                <button class="chip" data-franchise="starwars">Star Wars</button>
+            </div>
+
+            <div class="sort-box">
+                <label for="sortSelect">Ordenar</label>
+                <select id="sortSelect">
+                    <option value="relevance">Mais relevantes</option>
+                    <option value="price-asc">Menor preço</option>
+                    <option value="price-desc">Maior preço</option>
+                    <option value="rating">Melhor avaliados</option>
+                    <option value="name">A - Z</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO -->
+    <div class="container collection-layout">
+
+        <aside class="filters" id="filters" aria-label="Filtros">
+            <div class="filters-head">
+                <h3><i class="fa-solid fa-sliders"></i> Filtros</h3>
+                <button class="icon-btn filters-close" data-close-filters aria-label="Fechar filtros"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <div class="filter-group">
+                <h4>Franquia</h4>
+                <label class="check"><input type="checkbox" name="franchise" value="marvel"><span></span> Marvel <em data-count-franchise="marvel"></em></label>
+                <label class="check"><input type="checkbox" name="franchise" value="dc"><span></span> DC Comics <em data-count-franchise="dc"></em></label>
+                <label class="check"><input type="checkbox" name="franchise" value="starwars"><span></span> Star Wars <em data-count-franchise="starwars"></em></label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Escala</h4>
+                <label class="check"><input type="checkbox" name="scale" value="1/10"><span></span> 1/10 Art Scale</label>
+                <label class="check"><input type="checkbox" name="scale" value="1/4"><span></span> 1/4 Legacy</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Preço máximo</h4>
+                <input type="range" id="priceRange" min="2000" max="17000" step="500" value="17000" class="range">
+                <div class="range-labels">
+                    <span>R$ 2k</span>
+                    <strong id="priceValue">Até R$ 17.000</strong>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Disponibilidade</h4>
+                <label class="check"><input type="checkbox" name="extra" value="sale"><span></span> Em oferta</label>
+                <label class="check"><input type="checkbox" name="extra" value="preorder"><span></span> Pré-venda</label>
+            </div>
+
+            <div class="filters-actions">
+                <button class="btn btn--outline btn--block" id="clearFilters">Limpar filtros</button>
+                <button class="btn btn--primary btn--block filters-apply" data-close-filters>Ver resultados</button>
+            </div>
+
+            <div class="help-card">
+                <i class="fa-solid fa-headset"></i>
+                <strong>Não achou o que procura?</strong>
+                <p>Nossa equipe encontra a peça para você.</p>
+                <a class="btn btn--whatsapp btn--sm btn--block" data-whatsapp="Olá! Estou procurando uma estátua que não encontrei no site." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Pedir ajuda</a>
+            </div>
+        </aside>
+
+        <main class="catalog">
+            <p class="results-count" id="resultsCount"></p>
+            <div class="catalog-grid" id="catalogGrid"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <i class="fa-solid fa-box-open"></i>
+                <h3>Nenhuma peça encontrada</h3>
+                <p>Tente ajustar os filtros ou fale com a gente que buscamos para você.</p>
+                <button class="btn btn--primary" id="emptyClear">Limpar filtros</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">FIGURE<span>ARTS</span></a>
+                <p>Estátuas e colecionáveis originais das maiores franquias, com curadoria de quem é fã.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/JoaoPmattos" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/jo%C3%A3opereiraa/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4>Loja</h4>
+                <ul>
+                    <li><a href="colecao.html">Coleção completa</a></li>
+                    <li><a href="index.html#prevenda">Pré-venda</a></li>
+                    <li><a href="colecao.html?franquia=marvel">Marvel</a></li>
+                    <li><a href="colecao.html?franquia=dc">DC Comics</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Ajuda</h4>
+                <ul>
+                    <li><a href="index.html#faq">Perguntas frequentes</a></li>
+                    <li><a href="index.html#faq">Trocas e devoluções</a></li>
+                    <li><a href="index.html#faq">Prazos de entrega</a></li>
+                    <li><a href="index.html#atendimento">Fale conosco</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Pagamento</h4>
+                <div class="payments">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-amex"></i>
+                    <i class="fa-brands fa-pix"></i>
+                    <i class="fa-solid fa-barcode"></i>
+                </div>
+                <p class="secure"><i class="fa-solid fa-lock"></i> Compra 100% segura</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span data-year>2026</span> FigureArts. Desenvolvido por João Pedro.</p>
+            <a href="#header" class="back-top-link">Voltar ao topo <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- COMPONENTES GLOBAIS -->
+    <a class="whatsapp-float" data-whatsapp="Olá! Vim pelo site e gostaria de atendimento." target="_blank" rel="noopener" aria-label="Atendimento pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tip">Precisa de ajuda? <strong>Fale conosco</strong></span>
+    </a>
+    <button class="back-top" id="backTop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrinho">
+        <div class="drawer-head">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Seu carrinho</h3>
+            <button class="icon-btn" data-close-cart aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="free-shipping" id="freeShipping"></div>
+        <ul class="cart-items" id="cartItems"></ul>
+        <div class="drawer-foot" id="cartFoot"></div>
+    </aside>
+
+    <div class="modal" id="quickView" aria-hidden="true" role="dialog" aria-modal="true"></div>
+    <div class="toast-stack" id="toastStack"></div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/colecao.js"></script>
+</body>
+
+</html>
